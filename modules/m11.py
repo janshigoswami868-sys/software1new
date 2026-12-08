@@ -77,4 +77,8 @@ electric_car.drive(3)
 gasoline_car.drive(3)
  
 print("Electric car", electric_car.registration_number, ":", electric_car.distance, "km")
+<<<<<<< HEAD
 print("Gasoline car", gasoline_car.registration_number, ":", gasoline_car.distance, "km")
+=======
+print("Gasoline car", gasoline_car.registration_number, ":", gasoline_car.distance, "km")
+>>>>>>> 8321c82e0cd1d181f6b55ca76afe2559556ef669
